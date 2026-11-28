@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-21T03:47:17Z",
+ "generated": "2026-11-28T04:05:35Z",
  "factors": [
   "G",
   "I",
@@ -24,18 +24,18 @@
    ],
    "est": [
     0,
-    0.02,
+    0.01,
     0.03,
     0.1,
-    0.07,
+    0.06,
     -0.24,
     -0.41
    ],
    "lam": 100,
-   "n_weeks": 985,
+   "n_weeks": 986,
    "n_oos": 444,
-   "r2_est": 0.2218,
-   "r2_prior": -0.256,
+   "r2_est": 0.2095,
+   "r2_prior": -0.303,
    "reason": "est mengalahkan prior dan R2 uji>0"
   },
   "WTI": {
@@ -59,10 +59,10 @@
     -0.15
    ],
    "lam": 300,
-   "n_weeks": 985,
+   "n_weeks": 986,
    "n_oos": 444,
-   "r2_est": 0.1481,
-   "r2_prior": 0.0601,
+   "r2_est": 0.1456,
+   "r2_prior": 0.0552,
    "reason": "est mengalahkan prior dan R2 uji>0"
   },
   "CU": {
@@ -86,10 +86,10 @@
     -0.32
    ],
    "lam": 100,
-   "n_weeks": 985,
+   "n_weeks": 986,
    "n_oos": 444,
-   "r2_est": 0.2144,
-   "r2_prior": 0.0639,
+   "r2_est": 0.2212,
+   "r2_prior": 0.0712,
    "reason": "est mengalahkan prior dan R2 uji>0"
   },
   "SPX": {
@@ -106,17 +106,17 @@
    "est": [
     0.4,
     0.1,
-    0.07,
+    0.06,
     0.02,
     -0.7,
     -0.07,
     -0.18
    ],
    "lam": 100,
-   "n_weeks": 985,
+   "n_weeks": 986,
    "n_oos": 444,
-   "r2_est": 0.5826,
-   "r2_prior": 0.1323,
+   "r2_est": 0.5927,
+   "r2_prior": 0.1453,
    "reason": "est mengalahkan prior dan R2 uji>0"
   },
   "NDX": {
@@ -140,10 +140,10 @@
     -0.13
    ],
    "lam": 100,
-   "n_weeks": 985,
+   "n_weeks": 986,
    "n_oos": 444,
-   "r2_est": 0.474,
-   "r2_prior": -0.199,
+   "r2_est": 0.487,
+   "r2_prior": -0.1833,
    "reason": "est mengalahkan prior dan R2 uji>0"
   },
   "BTC": {
@@ -159,7 +159,7 @@
    ],
    "est": [
     0.1,
-    0.09,
+    0.08,
     0.03,
     0.1,
     -0.16,
@@ -167,10 +167,10 @@
     -0.1
    ],
    "lam": 30,
-   "n_weeks": 635,
+   "n_weeks": 636,
    "n_oos": 286,
-   "r2_est": 0.0553,
-   "r2_prior": -1.7419,
+   "r2_est": 0.0618,
+   "r2_prior": -1.7095,
    "reason": "est mengalahkan prior dan R2 uji>0"
   },
   "EEM": {
@@ -186,7 +186,7 @@
    ],
    "est": [
     0.3,
-    0.12,
+    0.11,
     0.04,
     -0.02,
     -0.58,
@@ -194,10 +194,10 @@
     -0.33
    ],
    "lam": 30,
-   "n_weeks": 985,
+   "n_weeks": 986,
    "n_oos": 444,
-   "r2_est": 0.423,
-   "r2_prior": -0.1476,
+   "r2_est": 0.4416,
+   "r2_prior": -0.1218,
    "reason": "est mengalahkan prior dan R2 uji>0"
   },
   "IHSG": {
@@ -213,18 +213,18 @@
    ],
    "est": [
     0.3,
-    0.13,
-    0.03,
+    0.12,
+    0.02,
     -0.0,
     -0.3,
     -0.05,
     -0.19
    ],
    "lam": 30,
-   "n_weeks": 963,
+   "n_weeks": 964,
    "n_oos": 434,
-   "r2_est": 0.1601,
-   "r2_prior": -0.3079,
+   "r2_est": 0.1672,
+   "r2_prior": -0.3024,
    "reason": "est mengalahkan prior dan R2 uji>0"
   },
   "EURUSD": {
@@ -248,10 +248,10 @@
     -0.82
    ],
    "lam": 30,
-   "n_weeks": 982,
+   "n_weeks": 983,
    "n_oos": 442,
    "r2_est": 0.6356,
-   "r2_prior": 0.5267,
+   "r2_prior": 0.5271,
    "reason": "est mengalahkan prior dan R2 uji>0"
   },
   "GBPUSD": {
@@ -275,10 +275,10 @@
     -0.63
    ],
    "lam": 300,
-   "n_weeks": 985,
+   "n_weeks": 986,
    "n_oos": 444,
    "r2_est": 0.4392,
-   "r2_prior": 0.3841,
+   "r2_prior": 0.3829,
    "reason": "est mengalahkan prior dan R2 uji>0"
   },
   "USDJPY": {
@@ -295,17 +295,17 @@
    "est": [
     0.1,
     0.26,
-    0.04,
+    0.03,
     -0.04,
     -0.16,
     0.29,
     0.33
    ],
    "lam": 30,
-   "n_weeks": 982,
+   "n_weeks": 983,
    "n_oos": 442,
-   "r2_est": 0.242,
-   "r2_prior": -0.0482,
+   "r2_est": 0.2388,
+   "r2_prior": -0.0602,
    "reason": "est mengalahkan prior dan R2 uji>0"
   },
   "AUDUSD": {
@@ -329,10 +329,10 @@
     -0.46
    ],
    "lam": 30,
-   "n_weeks": 985,
+   "n_weeks": 986,
    "n_oos": 444,
-   "r2_est": 0.3545,
-   "r2_prior": 0.2228,
+   "r2_est": 0.3544,
+   "r2_prior": 0.2194,
    "reason": "est mengalahkan prior dan R2 uji>0"
   },
   "USDIDR": {
@@ -351,15 +351,15 @@
     0.04,
     -0.04,
     -0.01,
-    0.15,
+    0.16,
     0.08,
     0.22
    ],
    "lam": 100,
-   "n_weeks": 981,
+   "n_weeks": 982,
    "n_oos": 442,
-   "r2_est": 0.1522,
-   "r2_prior": -0.9525,
+   "r2_est": 0.1579,
+   "r2_prior": -0.9124,
    "reason": "est mengalahkan prior dan R2 uji>0"
   }
  }
