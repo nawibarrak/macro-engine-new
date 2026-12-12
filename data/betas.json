@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T08:44:55Z",
+ "generated": "2026-12-12T19:14:07Z",
  "factors": [
   "G",
   "I",
@@ -28,14 +28,14 @@
     0.01,
     0.08,
     0.02,
-    -0.2,
+    -0.19,
     -0.4
    ],
    "lam": 30,
-   "n_weeks": 987,
+   "n_weeks": 988,
    "n_oos": 445,
-   "r2_est": 0.2004,
-   "r2_prior": -0.3383,
+   "r2_est": 0.2058,
+   "r2_prior": -0.3327,
    "reason": "est mengalahkan prior dan R2 uji>0"
   },
   "WTI": {
@@ -59,10 +59,10 @@
     -0.15
    ],
    "lam": 300,
-   "n_weeks": 987,
+   "n_weeks": 988,
    "n_oos": 445,
-   "r2_est": 0.1449,
-   "r2_prior": 0.0544,
+   "r2_est": 0.1475,
+   "r2_prior": 0.056,
    "reason": "est mengalahkan prior dan R2 uji>0"
   },
   "CU": {
@@ -86,10 +86,10 @@
     -0.32
    ],
    "lam": 100,
-   "n_weeks": 987,
+   "n_weeks": 988,
    "n_oos": 445,
-   "r2_est": 0.2193,
-   "r2_prior": 0.0675,
+   "r2_est": 0.2218,
+   "r2_prior": 0.0688,
    "reason": "est mengalahkan prior dan R2 uji>0"
   },
   "SPX": {
@@ -113,10 +113,10 @@
     -0.18
    ],
    "lam": 100,
-   "n_weeks": 987,
+   "n_weeks": 988,
    "n_oos": 445,
-   "r2_est": 0.5911,
-   "r2_prior": 0.1458,
+   "r2_est": 0.5946,
+   "r2_prior": 0.1449,
    "reason": "est mengalahkan prior dan R2 uji>0"
   },
   "NDX": {
@@ -140,10 +140,10 @@
     -0.13
    ],
    "lam": 100,
-   "n_weeks": 987,
+   "n_weeks": 988,
    "n_oos": 445,
-   "r2_est": 0.4863,
-   "r2_prior": -0.1822,
+   "r2_est": 0.4907,
+   "r2_prior": -0.1836,
    "reason": "est mengalahkan prior dan R2 uji>0"
   },
   "BTC": {
@@ -160,17 +160,17 @@
    "est": [
     0.1,
     0.09,
-    0.02,
+    0.03,
     0.1,
-    -0.15,
+    -0.16,
     -0.07,
     -0.11
    ],
    "lam": 30,
-   "n_weeks": 637,
-   "n_oos": 286,
-   "r2_est": 0.0621,
-   "r2_prior": -1.7634,
+   "n_weeks": 638,
+   "n_oos": 288,
+   "r2_est": 0.0629,
+   "r2_prior": -1.65,
    "reason": "est mengalahkan prior dan R2 uji>0"
   },
   "EEM": {
@@ -194,10 +194,10 @@
     -0.33
    ],
    "lam": 30,
-   "n_weeks": 987,
+   "n_weeks": 988,
    "n_oos": 445,
-   "r2_est": 0.4443,
-   "r2_prior": -0.1197,
+   "r2_est": 0.4507,
+   "r2_prior": -0.1206,
    "reason": "est mengalahkan prior dan R2 uji>0"
   },
   "IHSG": {
@@ -214,17 +214,17 @@
    "est": [
     0.3,
     0.12,
-    0.03,
-    -0.0,
+    0.02,
+    -0.01,
     -0.3,
     -0.05,
     -0.19
    ],
    "lam": 30,
-   "n_weeks": 965,
+   "n_weeks": 966,
    "n_oos": 435,
-   "r2_est": 0.168,
-   "r2_prior": -0.3009,
+   "r2_est": 0.1691,
+   "r2_prior": -0.2996,
    "reason": "est mengalahkan prior dan R2 uji>0"
   },
   "EURUSD": {
@@ -248,10 +248,10 @@
     -0.82
    ],
    "lam": 30,
-   "n_weeks": 984,
-   "n_oos": 442,
-   "r2_est": 0.6349,
-   "r2_prior": 0.5258,
+   "n_weeks": 985,
+   "n_oos": 444,
+   "r2_est": 0.6355,
+   "r2_prior": 0.5266,
    "reason": "est mengalahkan prior dan R2 uji>0"
   },
   "GBPUSD": {
@@ -269,16 +269,16 @@
     0.1,
     0.04,
     0.02,
-    -0.01,
+    -0.0,
     -0.11,
     -0.0,
     -0.63
    ],
    "lam": 300,
-   "n_weeks": 987,
+   "n_weeks": 988,
    "n_oos": 445,
    "r2_est": 0.4395,
-   "r2_prior": 0.3827,
+   "r2_prior": 0.3832,
    "reason": "est mengalahkan prior dan R2 uji>0"
   },
   "USDJPY": {
@@ -302,10 +302,10 @@
     0.33
    ],
    "lam": 30,
-   "n_weeks": 984,
-   "n_oos": 442,
-   "r2_est": 0.2371,
-   "r2_prior": -0.0696,
+   "n_weeks": 985,
+   "n_oos": 444,
+   "r2_est": 0.2372,
+   "r2_prior": -0.0724,
    "reason": "est mengalahkan prior dan R2 uji>0"
   },
   "AUDUSD": {
@@ -325,14 +325,14 @@
     0.01,
     -0.0,
     -0.28,
-    -0.07,
+    -0.06,
     -0.46
    ],
    "lam": 30,
-   "n_weeks": 987,
+   "n_weeks": 988,
    "n_oos": 445,
-   "r2_est": 0.3531,
-   "r2_prior": 0.2174,
+   "r2_est": 0.3566,
+   "r2_prior": 0.2201,
    "reason": "est mengalahkan prior dan R2 uji>0"
   },
   "USDIDR": {
@@ -356,10 +356,10 @@
     0.22
    ],
    "lam": 100,
-   "n_weeks": 983,
+   "n_weeks": 984,
    "n_oos": 442,
-   "r2_est": 0.1596,
-   "r2_prior": -0.9083,
+   "r2_est": 0.1574,
+   "r2_prior": -0.912,
    "reason": "est mengalahkan prior dan R2 uji>0"
   }
  }
