@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T19:14:07Z",
+ "generated": "2026-12-19T19:40:32Z",
  "factors": [
   "G",
   "I",
@@ -32,10 +32,10 @@
     -0.4
    ],
    "lam": 30,
-   "n_weeks": 988,
-   "n_oos": 445,
-   "r2_est": 0.2058,
-   "r2_prior": -0.3327,
+   "n_weeks": 989,
+   "n_oos": 446,
+   "r2_est": 0.2066,
+   "r2_prior": -0.329,
    "reason": "est mengalahkan prior dan R2 uji>0"
   },
   "WTI": {
@@ -59,10 +59,10 @@
     -0.15
    ],
    "lam": 300,
-   "n_weeks": 988,
-   "n_oos": 445,
-   "r2_est": 0.1475,
-   "r2_prior": 0.056,
+   "n_weeks": 989,
+   "n_oos": 446,
+   "r2_est": 0.1477,
+   "r2_prior": 0.0557,
    "reason": "est mengalahkan prior dan R2 uji>0"
   },
   "CU": {
@@ -86,10 +86,10 @@
     -0.32
    ],
    "lam": 100,
-   "n_weeks": 988,
-   "n_oos": 445,
-   "r2_est": 0.2218,
-   "r2_prior": 0.0688,
+   "n_weeks": 989,
+   "n_oos": 446,
+   "r2_est": 0.2212,
+   "r2_prior": 0.0674,
    "reason": "est mengalahkan prior dan R2 uji>0"
   },
   "SPX": {
@@ -113,10 +113,10 @@
     -0.18
    ],
    "lam": 100,
-   "n_weeks": 988,
-   "n_oos": 445,
-   "r2_est": 0.5946,
-   "r2_prior": 0.1449,
+   "n_weeks": 989,
+   "n_oos": 446,
+   "r2_est": 0.593,
+   "r2_prior": 0.1402,
    "reason": "est mengalahkan prior dan R2 uji>0"
   },
   "NDX": {
@@ -140,10 +140,10 @@
     -0.13
    ],
    "lam": 100,
-   "n_weeks": 988,
-   "n_oos": 445,
-   "r2_est": 0.4907,
-   "r2_prior": -0.1836,
+   "n_weeks": 989,
+   "n_oos": 446,
+   "r2_est": 0.4897,
+   "r2_prior": -0.188,
    "reason": "est mengalahkan prior dan R2 uji>0"
   },
   "BTC": {
@@ -167,10 +167,10 @@
     -0.11
    ],
    "lam": 30,
-   "n_weeks": 638,
+   "n_weeks": 639,
    "n_oos": 288,
-   "r2_est": 0.0629,
-   "r2_prior": -1.65,
+   "r2_est": 0.0602,
+   "r2_prior": -1.6505,
    "reason": "est mengalahkan prior dan R2 uji>0"
   },
   "EEM": {
@@ -194,10 +194,10 @@
     -0.33
    ],
    "lam": 30,
-   "n_weeks": 988,
-   "n_oos": 445,
-   "r2_est": 0.4507,
-   "r2_prior": -0.1206,
+   "n_weeks": 989,
+   "n_oos": 446,
+   "r2_est": 0.4501,
+   "r2_prior": -0.1236,
    "reason": "est mengalahkan prior dan R2 uji>0"
   },
   "IHSG": {
@@ -221,10 +221,10 @@
     -0.19
    ],
    "lam": 30,
-   "n_weeks": 966,
-   "n_oos": 435,
-   "r2_est": 0.1691,
-   "r2_prior": -0.2996,
+   "n_weeks": 967,
+   "n_oos": 436,
+   "r2_est": 0.1675,
+   "r2_prior": -0.3036,
    "reason": "est mengalahkan prior dan R2 uji>0"
   },
   "EURUSD": {
@@ -248,10 +248,10 @@
     -0.82
    ],
    "lam": 30,
-   "n_weeks": 985,
+   "n_weeks": 986,
    "n_oos": 444,
-   "r2_est": 0.6355,
-   "r2_prior": 0.5266,
+   "r2_est": 0.6326,
+   "r2_prior": 0.5236,
    "reason": "est mengalahkan prior dan R2 uji>0"
   },
   "GBPUSD": {
@@ -269,16 +269,16 @@
     0.1,
     0.04,
     0.02,
-    -0.0,
+    -0.01,
     -0.11,
     -0.0,
     -0.63
    ],
    "lam": 300,
-   "n_weeks": 988,
-   "n_oos": 445,
-   "r2_est": 0.4395,
-   "r2_prior": 0.3832,
+   "n_weeks": 989,
+   "n_oos": 446,
+   "r2_est": 0.4398,
+   "r2_prior": 0.384,
    "reason": "est mengalahkan prior dan R2 uji>0"
   },
   "USDJPY": {
@@ -302,10 +302,10 @@
     0.33
    ],
    "lam": 30,
-   "n_weeks": 985,
+   "n_weeks": 986,
    "n_oos": 444,
-   "r2_est": 0.2372,
-   "r2_prior": -0.0724,
+   "r2_est": 0.2329,
+   "r2_prior": -0.0747,
    "reason": "est mengalahkan prior dan R2 uji>0"
   },
   "AUDUSD": {
@@ -329,10 +329,10 @@
     -0.46
    ],
    "lam": 30,
-   "n_weeks": 988,
-   "n_oos": 445,
-   "r2_est": 0.3566,
-   "r2_prior": 0.2201,
+   "n_weeks": 989,
+   "n_oos": 446,
+   "r2_est": 0.3554,
+   "r2_prior": 0.2186,
    "reason": "est mengalahkan prior dan R2 uji>0"
   },
   "USDIDR": {
@@ -356,10 +356,10 @@
     0.22
    ],
    "lam": 100,
-   "n_weeks": 984,
-   "n_oos": 442,
-   "r2_est": 0.1574,
-   "r2_prior": -0.912,
+   "n_weeks": 985,
+   "n_oos": 444,
+   "r2_est": 0.1575,
+   "r2_prior": -0.9042,
    "reason": "est mengalahkan prior dan R2 uji>0"
   }
  }
